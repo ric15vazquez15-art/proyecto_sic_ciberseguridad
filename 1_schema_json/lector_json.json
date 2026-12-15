@@ -1,0 +1,47 @@
+
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Event Schema",
+  "type": "object",
+  "properties": {
+    "timestamp": {
+      "type": "number"
+    },
+    "src_ip": {
+      "type": "string"
+    },
+    "dst_ip": {
+      "type": "string"
+    },
+    "protocol": {
+      "type": "integer"
+    },
+    "src_port": {
+      "type": "integer"
+    },
+    "dst_port": {
+      "type": "integer"
+    },
+    "length": {
+      "type": "integer"
+    },
+    "ttl": {
+      "type": "integer"
+    },
+    "tcp_flags": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "timestamp",
+    "src_ip",
+    "dst_ip",
+    "protocol",
+    "src_port",
+    "dst_port",
+    "length",
+    "ttl",
+    "tcp_flags"
+  ],
+  "additionalProperties": false
+}

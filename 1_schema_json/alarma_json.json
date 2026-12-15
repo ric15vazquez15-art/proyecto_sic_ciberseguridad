@@ -1,0 +1,24 @@
+
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Alarm Schema",
+  "type": "object",
+  "properties": {
+    "src_ip": {
+      "type": "string"
+    },
+    "etiqueta_ataque": {
+      "type": "string"
+    },
+    "severidad": {
+      "type": "string",
+      "enum": ["baja", "media", "alta", "critica"]
+    }
+  },
+  "required": [
+    "src_ip",
+    "etiqueta_ataque",
+    "severidad"
+  ],
+  "additionalProperties": false
+}
