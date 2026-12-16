@@ -1,1 +1,2 @@
-"algo por ejemplo" 
+En esta carpeta se almacenan los archivos JSON, y el script de validación.
+Sirven como plantillas que el tráfico de red debe cumplir.
