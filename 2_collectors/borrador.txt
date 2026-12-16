@@ -1,1 +1,2 @@
-"algo por ejemplo" 
+En esta carpeta se almacenan los scripts para capturar los eventos de red y la extraccion de sus caracteristicas, con estas realizar el calculo de los descriptores.
+Los eventos ya capturados van a una cola de Redis antes de entrar a los modelos de IA
